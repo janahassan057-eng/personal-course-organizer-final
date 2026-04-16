@@ -1,0 +1,128 @@
+
+@media (max-width: 1300px) {
+    .bar a {
+        padding-left: 40px; 
+    }
+    
+    div.all, div.section {
+        width: 60%; 
+    }
+    
+    header .header .p {
+        font-size: 24px; 
+        width: 55%;
+    }
+}
+
+
+@media (max-width: 1181px) {
+    .bar a {
+        padding-left: 20px;
+        font-size: 18px;
+    }
+
+    header .header .himg img {
+        width: 250px; 
+        margin-left: 20px;
+    }
+}
+
+
+@media (max-width: 992px) {
+    div.all, div.section {
+        width: 80%; 
+    }
+    
+    div.table {
+        width: 95%; 
+    }
+}
+
+
+@media (max-width: 769px) {
+    
+    .logo, .bar, header .header .p, header .header .himg {
+        float: none;
+        width: 100%;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+   
+    .logo img {
+        width: 30%;
+        margin-top: 15px;
+    }
+
+    .bar {
+        margin-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .bar a {
+        display: block; 
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* تظبيط جزء الترحيب (النص والصورة) */
+    header .header {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    header .header .himg img {
+        width: 60%;
+        margin: 20px auto;
+    }
+
+    header .header .p {
+        width: 90%;
+        font-size: 18px;
+        margin-top: 0;
+    }
+
+    
+    .table {
+        overflow-x: auto;
+        display: block;
+    }
+    table {
+        min-width: 600px;
+    }
+
+   
+    input, select {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 10px;
+    }
+}
+
+
+@media (max-width: 577px) {
+    header .header .himg img {
+        width: 80%; 
+    }
+
+    button.contact, div.add button {
+        width: 100%; 
+    }
+    
+    div.all, div.section {
+        width: 90%;
+        padding: 20px;
+    }
+}
+
+
+@media (max-width: 371px) {
+    header .header .p {
+        font-size: 16px; 
+        padding: 5px;
+    }
+
+    .logo img {
+        width: 40%;
+    }
+}
